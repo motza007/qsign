@@ -1,0 +1,3 @@
+-dontwarn com.google.android.gms.**
+-dontwarn com.android.billingclient.**
+-keepattributes *Annotation*
